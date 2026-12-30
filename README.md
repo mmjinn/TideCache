@@ -3,6 +3,9 @@
 Code for **"TideCache: Training-Free KV Caching for Insertion-Deletion Editing
 in Diffusion Language Models"** (AAAI 2027).
 
+The extended version of the paper, with appendices, is on arXiv:
+[arXiv:2612.26137](https://arxiv.org/abs/2612.26137).
+
 Variable-length diffusion language models insert and delete tokens in the
 middle of the sequence, which shifts every later token and invalidates
 position-bound KV caches. TideCache keeps the cache usable without any
