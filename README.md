@@ -1,6 +1,6 @@
 # TideCache
 
-Code for **"TideCache: Training-free KV Caching for Insertion-Deletion Editing
+Code for **"TideCache: Training-Free KV Caching for Insertion-Deletion Editing
 in Diffusion Language Models"** (AAAI 2027).
 
 Variable-length diffusion language models insert and delete tokens in the
@@ -81,7 +81,7 @@ generating past the target line counts as an error.
 
 ```bibtex
 @inproceedings{lee2027tidecache,
-  title     = {TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models},
+  title     = {TideCache: Training-Free KV Caching for Insertion-Deletion Editing in Diffusion Language Models},
   author    = {Lee, Dongjin and Lee, Che Hyun and Yoon, Sungroh},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
   year      = {2027}
